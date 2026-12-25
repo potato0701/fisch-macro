@@ -1,0 +1,3 @@
+1.0.0
+e873570cd51962e6172417216d230149e006bdebfb6f0db8cb2f47cdf8a0ebd8
+First version with updates
